@@ -11,6 +11,7 @@ Website of AET Studio, an independent developer of Android games and apps: https
 
 - `index.html` – studio home page (EN/TR, light/dark theme)
 - `img/` – app icons, feature graphics and screenshots used by the home page
+- `<app>/`, `tr/<app>/`, `press/`, `tr/press/` – generated app pages and press kit (do not edit by hand)
 - `app-ads.txt` – AdMob authorized sellers (must stay at the site root)
 - `privacy.html`, `delete-account.html` – redirects for old MyNotes links
 
