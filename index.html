@@ -9,8 +9,116 @@
 <meta property="og:description" content="Independent Android games and apps: Glyph Shooter, AlcheMaze, Crown World and MyNotes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aetstudioinfo.github.io/">
-<meta property="og:image" content="https://aetstudioinfo.github.io/img/glyphshooter-feature.jpg">
+<meta property="og:image" content="https://aetstudioinfo.github.io/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AET Studio: Glyph Shooter, AlcheMaze, Crown World and MyNotes">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aetstudioinfo.github.io/">
 <meta name="color-scheme" content="dark light">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://aetstudioinfo.github.io/#org",
+   "name": "AET Studio",
+   "url": "https://aetstudioinfo.github.io/",
+   "logo": "https://aetstudioinfo.github.io/img/aet-logo.png",
+   "email": "aetstudioinfo@gmail.com"
+  },
+  {
+   "@type": "WebSite",
+   "name": "AET Studio",
+   "url": "https://aetstudioinfo.github.io/",
+   "publisher": {
+    "@id": "https://aetstudioinfo.github.io/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Glyph Shooter: Galaxy Defense",
+   "description": "Letters, numbers and symbols attack! A typographic space shooter where every glyph is a different enemy.",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Android",
+   "softwareVersion": "1.0.7",
+   "dateModified": "2026-12-21",
+   "url": "https://aetstudioinfo.github.io/#glyphshooter",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.aetstudio.glyphshooter",
+   "image": "https://aetstudioinfo.github.io/img/glyphshooter-icon.png",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://aetstudioinfo.github.io/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "AlcheMaze: Merge Tower Defense",
+   "description": "A calm, minimalist tower defense where your towers are the maze. Merge elements and discover 88 towers.",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Android",
+   "softwareVersion": "1.0.6",
+   "dateModified": "2026-12-22",
+   "url": "https://aetstudioinfo.github.io/#alchemaze",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.aetstudio.alchemaze",
+   "image": "https://aetstudioinfo.github.io/img/alchemaze-icon.png",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://aetstudioinfo.github.io/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Crown World: Puzzle Games",
+   "description": "Eight brain puzzles in one app, with a fresh daily puzzle for every game.",
+   "applicationCategory": "GameApplication",
+   "operatingSystem": "Android",
+   "softwareVersion": "1.0.3",
+   "dateModified": "2026-12-21",
+   "url": "https://aetstudioinfo.github.io/#crownworld",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.aetstudio.crownworld",
+   "image": "https://aetstudioinfo.github.io/img/crownworld-icon.png",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://aetstudioinfo.github.io/#org"
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "MyNotes",
+   "description": "A simple, private notebook for notes, checklists, drawings and reminders.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Android",
+   "softwareVersion": "1.5.4",
+   "dateModified": "2026-11-30",
+   "url": "https://aetstudioinfo.github.io/#mynotes",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.aetstudio.mynotes",
+   "image": "https://aetstudioinfo.github.io/img/mynotes-icon.png",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@id": "https://aetstudioinfo.github.io/#org"
+   }
+  }
+ ]
+}
+</script>
 <link rel="icon" type="image/png" href="img/aet-logo.png">
 <link rel="apple-touch-icon" href="img/aet-logo.png">
 <script>
@@ -167,7 +275,9 @@
   .features li::before { content: "◆"; position: absolute; left: 0; color: var(--c); font-size: 0.68rem; top: 5px; }
   .shots { display: flex; gap: 12px; overflow-x: auto; padding: 4px 28px 8px; margin: 22px -28px 0; scroll-padding-inline: 28px; scroll-snap-type: x proximity; scrollbar-width: none; -ms-overflow-style: none; }
   .shots::-webkit-scrollbar { display: none; }
-  .shots img { height: 340px; width: auto; border-radius: 14px; flex: none; scroll-snap-align: start; border: 1px solid var(--line); background: var(--panel-2); }
+  .shot { flex: none; padding: 0; border: 0; background: none; border-radius: 14px; scroll-snap-align: start; cursor: zoom-in; }
+  .shot:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+  .shots img { display: block; height: 340px; width: auto; border-radius: 14px; border: 1px solid var(--line); background: var(--panel-2); }
   .shots-wrap { position: relative; }
   .shots-arrow {
     position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
@@ -180,6 +290,35 @@
   .shots-arrow.prev { left: -6px; } .shots-arrow.next { right: -6px; }
   .shots-arrow[hidden] { display: none; }
   @media (hover: none) { .shots-arrow { display: none; } }
+  /* son sürümdeki yenilikler */
+  .news { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .news h3 { margin: 0; font-size: 1.05rem; line-height: 1.35; }
+  .news time { color: var(--muted); font-size: 0.88rem; }
+  .news ul { margin: 0; padding: 0 0 0 18px; display: grid; gap: 6px; color: var(--soft); font-size: 0.93rem; }
+  .news li::marker { color: var(--c); }
+
+  /* tam ekran görüntüleyici (JS: TAM EKRAN GÖRÜNTÜLEYİCİ) */
+  .viewer { width: 100%; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(8,7,11,0.94); color: #f3f1f7; overflow: hidden; }
+  .viewer::backdrop { background: none; }
+  .viewer-track { display: flex; height: 100%; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior: contain; touch-action: pan-x pinch-zoom; scrollbar-width: none; }
+  .viewer-track::-webkit-scrollbar { display: none; }
+  .viewer-slide { flex: 0 0 100%; height: 100%; display: grid; place-items: center; scroll-snap-align: center; scroll-snap-stop: always; padding: 60px 12px 24px; }
+  .viewer-slide img { display: block; max-width: 100%; max-height: calc(100vh - 84px); max-height: calc(100dvh - 84px); width: auto; height: auto; border-radius: 16px; }
+  .viewer-count { position: absolute; top: 0; left: 22px; line-height: 60px; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+  .viewer button { position: absolute; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.22); background: rgba(20,19,25,0.8); color: inherit; cursor: pointer; display: grid; place-items: center; padding: 0; }
+  .viewer button:hover { background: #2a2833; }
+  .viewer button:focus-visible { outline: 2px solid #f3f1f7; outline-offset: 2px; }
+  .viewer button[hidden] { display: none; }
+  .viewer svg { width: 20px; height: 20px; }
+  .viewer-close { top: 8px; right: 16px; }
+  .viewer-prev, .viewer-next { top: calc(50% - 22px); }
+  .viewer-prev { left: max(16px, calc(50% - 380px)); } .viewer-next { right: max(16px, calc(50% - 380px)); }
+  @media (hover: none) { .viewer-prev, .viewer-next { display: none; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .viewer[open] { animation: viewerIn .2s ease-out; }
+    @keyframes viewerIn { from { opacity: 0; } }
+  }
+
   .app-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 22px; }
   .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 12px; font-weight: 700; text-decoration: none; font-size: 0.95rem; background: var(--btn-bg); color: var(--btn-fg); transition: transform .15s; }
   .btn:hover { transform: translateY(-2px); }
@@ -208,6 +347,7 @@
   @media (max-width: 760px) {
     .nav-right > a { display: none; }
     .app-cols { grid-template-columns: 1fr; gap: 18px; }
+    .news { grid-template-columns: 1fr; gap: 12px; }
     .about { grid-template-columns: 1fr; }
     .app-body { padding: 0 18px 22px; }
     .shots { padding: 4px 18px 8px; margin: 20px -18px 0; scroll-padding-inline: 18px; }
@@ -283,25 +423,43 @@
             <div>
               <ul class="features" lang="en">
                 <li>10 stages, 100 levels and multi-phase bosses</li>
-                <li>6 ships, 10 drones and a 200+ node research tree</li>
+                <li>6 ships, 10 drones and a star map research tree with 170+ nodes</li>
                 <li>Endless War, weekly challenge and daily modes</li>
                 <li>6 themes, 40 achievements · 6 languages · offline</li>
               </ul>
               <ul class="features" lang="tr">
                 <li>10 aşama, 100 bölüm ve çok fazlı boss'lar</li>
-                <li>6 gemi, 10 dron ve 200'ü aşkın düğümlü araştırma ağacı</li>
+                <li>6 gemi, 10 dron ve 170'i aşkın düğümlü yıldız haritası</li>
                 <li>Sonsuz Savaş, haftalık meydan okuma ve günlük modlar</li>
                 <li>6 tema, 40 başarım · 6 dil · çevrimdışı</li>
               </ul>
             </div>
           </div>
           <div class="shots">
-            <img src="img/glyphshooter-1.jpg" alt="Glyph Shooter screenshot 1" width="540" height="960" loading="lazy">
-            <img src="img/glyphshooter-2.jpg" alt="Glyph Shooter screenshot 2" width="540" height="960" loading="lazy">
-            <img src="img/glyphshooter-3.jpg" alt="Glyph Shooter screenshot 3" width="540" height="960" loading="lazy">
-            <img src="img/glyphshooter-4.jpg" alt="Glyph Shooter screenshot 4" width="540" height="960" loading="lazy">
-            <img src="img/glyphshooter-5.jpg" alt="Glyph Shooter screenshot 5" width="540" height="960" loading="lazy">
-            <img src="img/glyphshooter-6.jpg" alt="Glyph Shooter screenshot 6" width="540" height="960" loading="lazy">
+            <button type="button" class="shot"><img src="img/glyphshooter-1.jpg" alt="Glyph Shooter: fighting armies of letters" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/glyphshooter-2.jpg" alt="Glyph Shooter: boss battle" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/glyphshooter-3.jpg" alt="Glyph Shooter: star map research tree" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/glyphshooter-4.jpg" alt="Glyph Shooter: choosing a power-up" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/glyphshooter-5.jpg" alt="Glyph Shooter: six themes" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/glyphshooter-6.jpg" alt="Glyph Shooter: Notebook theme" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/glyphshooter-7.jpg" alt="Glyph Shooter: ships" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/glyphshooter-8.jpg" alt="Glyph Shooter: stages and levels" width="720" height="1280" loading="lazy"></button>
+          </div>
+          <div class="news">
+            <div class="news-head">
+              <h3><span lang="en">What's new in 1.0.7</span><span lang="tr">1.0.7 sürümündeki yenilikler</span></h3>
+              <time datetime="2026-12-21"><span lang="en">December 21, 2026</span><span lang="tr">21 Aralık 2026</span></time>
+            </div>
+            <ul lang="en">
+              <li>Refreshed shop: GLYPH packs and Ad-Free are easier to find</li>
+              <li>Short on GLYPHS? Jump to the packs with one tap</li>
+              <li>Enemies now glow in every theme</li>
+            </ul>
+            <ul lang="tr">
+              <li>Yenilenen mağaza: GLİF paketleri ve Reklamsız artık daha kolay bulunuyor</li>
+              <li>GLİF yetmedi mi? Tek dokunuşla paketlere geç</li>
+              <li>Düşmanlar artık her temada parlıyor</li>
+            </ul>
           </div>
           <div class="app-actions">
             <a class="btn" href="https://play.google.com/store/apps/details?id=com.aetstudio.glyphshooter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.2v17.6a1 1 0 0 0 1.5.86L21 12 6.5 2.34A1 1 0 0 0 5 3.2z"/></svg><span lang="en">Get it on Google Play</span><span lang="tr">Google Play'den indir</span></a>
@@ -328,26 +486,46 @@
             </div>
             <div>
               <ul class="features" lang="en">
-                <li>7 elements and 72 tower types to discover</li>
+                <li>7 elements and 88 towers to discover, up to Mythic</li>
                 <li>Merge towers, brew new ones, trigger reactions</li>
-                <li>7 maps, active abilities and a huge skill tree</li>
-                <li>Cards, chests · plays offline · no pop-up ads</li>
+                <li>15 living maps, 22 enemy types and giant bosses</li>
+                <li>Active abilities, a huge skill tree, cards and chests</li>
+                <li>Plays offline · no pop-up ads</li>
               </ul>
               <ul class="features" lang="tr">
-                <li>7 element ve keşfedilecek 72 kule türü</li>
+                <li>7 element ve Mitik'e kadar keşfedilecek 88 kule</li>
                 <li>Kuleleri birleştir, yenilerini üret, tepkimeleri tetikle</li>
-                <li>7 harita, aktif yetenekler ve dev bir yetenek ağacı</li>
-                <li>Kartlar, sandıklar · çevrimdışı · açılır reklam yok</li>
+                <li>15 canlı harita, 22 düşman türü ve dev bosslar</li>
+                <li>Aktif yetenekler, dev bir yetenek ağacı, kartlar ve sandıklar</li>
+                <li>Çevrimdışı · açılır reklam yok</li>
               </ul>
             </div>
           </div>
           <div class="shots">
-            <img src="img/alchemaze-1.jpg" alt="AlcheMaze screenshot 1" width="540" height="960" loading="lazy">
-            <img src="img/alchemaze-2.jpg" alt="AlcheMaze screenshot 2" width="540" height="960" loading="lazy">
-            <img src="img/alchemaze-3.jpg" alt="AlcheMaze screenshot 3" width="540" height="960" loading="lazy">
-            <img src="img/alchemaze-4.jpg" alt="AlcheMaze screenshot 4" width="540" height="960" loading="lazy">
-            <img src="img/alchemaze-5.jpg" alt="AlcheMaze screenshot 5" width="540" height="960" loading="lazy">
-            <img src="img/alchemaze-6.jpg" alt="AlcheMaze screenshot 6" width="540" height="960" loading="lazy">
+            <button type="button" class="shot"><img src="img/alchemaze-1.jpg" alt="AlcheMaze: towers forming the maze" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/alchemaze-2.jpg" alt="AlcheMaze: choosing an evolution" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/alchemaze-3.jpg" alt="AlcheMaze: recipe map" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/alchemaze-4.jpg" alt="AlcheMaze: Volcano map" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/alchemaze-5.jpg" alt="AlcheMaze: elemental abilities" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/alchemaze-6.jpg" alt="AlcheMaze: skill tree" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/alchemaze-7.jpg" alt="AlcheMaze: cards" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/alchemaze-8.jpg" alt="AlcheMaze: victory screen" width="720" height="1280" loading="lazy"></button>
+          </div>
+          <div class="news">
+            <div class="news-head">
+              <h3><span lang="en">What's new in 1.0.6</span><span lang="tr">1.0.6 sürümündeki yenilikler</span></h3>
+              <time datetime="2026-12-22"><span lang="en">December 22, 2026</span><span lang="tr">22 Aralık 2026</span></time>
+            </div>
+            <ul lang="en">
+              <li>4 new bosses, including the Grave King</li>
+              <li>Quest mode, the Essence tree and a free Daily Wheel spin</li>
+              <li>New look and attacks for all 88 towers</li>
+            </ul>
+            <ul lang="tr">
+              <li>Mezar Kralı dahil 4 yeni boss</li>
+              <li>Görev modu, Öz ağacı ve her gün ücretsiz Günlük Çark</li>
+              <li>88 kulenin hepsine yeni görünüm ve atış</li>
+            </ul>
           </div>
           <div class="app-actions">
             <a class="btn" href="https://play.google.com/store/apps/details?id=com.aetstudio.alchemaze"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.2v17.6a1 1 0 0 0 1.5.86L21 12 6.5 2.34A1 1 0 0 0 5 3.2z"/></svg><span lang="en">Get it on Google Play</span><span lang="tr">Google Play'den indir</span></a>
@@ -374,13 +552,13 @@
             </div>
             <div>
               <ul class="features" lang="en">
-                <li>Crown Grid, Arrows, Words, Letter Wheel, Sudoku, Blocks, Zip and Tango</li>
+                <li>Crown Grid, Arrows, Words, Letter Wheel, Sudoku, Blocks, Path and Sun &amp; Moon</li>
                 <li>New daily puzzles, streaks and monthly trophies</li>
                 <li>Leaderboards and cloud save with Google Play Games</li>
                 <li>Light &amp; dark themes · 6 languages · works offline</li>
               </ul>
               <ul class="features" lang="tr">
-                <li>Crown Grid, Oklar, Kelimeler, Harf Çemberi, Sudoku, Bloklar, Zip ve Tango</li>
+                <li>Crown Grid, Oklar, Kelimeler, Harf Çemberi, Sudoku, Bloklar, Yol ile Güneş ve Ay</li>
                 <li>Günlük yeni bulmacalar, seriler ve aylık kupalar</li>
                 <li>Google Play Games ile sıralamalar ve bulut kaydı</li>
                 <li>Açık ve koyu tema · 6 dil · çevrimdışı</li>
@@ -388,12 +566,30 @@
             </div>
           </div>
           <div class="shots">
-            <img src="img/crownworld-1.jpg" alt="Crown World screenshot 1" width="540" height="960" loading="lazy">
-            <img src="img/crownworld-2.jpg" alt="Crown World screenshot 2" width="540" height="960" loading="lazy">
-            <img src="img/crownworld-3.jpg" alt="Crown World screenshot 3" width="540" height="960" loading="lazy">
-            <img src="img/crownworld-4.jpg" alt="Crown World screenshot 4" width="540" height="960" loading="lazy">
-            <img src="img/crownworld-5.jpg" alt="Crown World screenshot 5" width="540" height="960" loading="lazy">
-            <img src="img/crownworld-6.jpg" alt="Crown World screenshot 6" width="540" height="960" loading="lazy">
+            <button type="button" class="shot"><img src="img/crownworld-1.jpg" alt="Crown World: home screen with 8 games" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/crownworld-2.jpg" alt="Crown World: Crown Grid" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/crownworld-3.jpg" alt="Crown World: Words" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/crownworld-4.jpg" alt="Crown World: Letter Wheel" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/crownworld-5.jpg" alt="Crown World: Arrows" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/crownworld-6.jpg" alt="Crown World: Sudoku" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/crownworld-7.jpg" alt="Crown World: Blocks" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/crownworld-8.jpg" alt="Crown World: Path and Sun &amp; Moon" width="720" height="1280" loading="lazy"></button>
+          </div>
+          <div class="news">
+            <div class="news-head">
+              <h3><span lang="en">What's new in 1.0.3</span><span lang="tr">1.0.3 sürümündeki yenilikler</span></h3>
+              <time datetime="2026-12-21"><span lang="en">December 21, 2026</span><span lang="tr">21 Aralık 2026</span></time>
+            </div>
+            <ul lang="en">
+              <li>Arrows rebuilt: fuller boards, mirrors, portals and 10 new shapes</li>
+              <li>Buy hints or hearts without leaving a level</li>
+              <li>Calm menu music, more sounds and volume sliders</li>
+            </ul>
+            <ul lang="tr">
+              <li>Oklar baştan yapıldı: daha dolu tahtalar, aynalar, portallar ve 10 yeni şekil</li>
+              <li>Bölümden çıkmadan ipucu ve can al</li>
+              <li>Sakin menü müziği, yeni sesler ve ses ayarı</li>
+            </ul>
           </div>
           <div class="app-actions">
             <a class="btn" href="https://play.google.com/store/apps/details?id=com.aetstudio.crownworld"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.2v17.6a1 1 0 0 0 1.5.86L21 12 6.5 2.34A1 1 0 0 0 5 3.2z"/></svg><span lang="en">Get it on Google Play</span><span lang="tr">Google Play'den indir</span></a>
@@ -434,12 +630,29 @@
             </div>
           </div>
           <div class="shots">
-            <img src="img/mynotes-1.jpg" alt="MyNotes screenshot 1" width="540" height="960" loading="lazy">
-            <img src="img/mynotes-2.jpg" alt="MyNotes screenshot 2" width="540" height="960" loading="lazy">
-            <img src="img/mynotes-3.jpg" alt="MyNotes screenshot 3" width="540" height="960" loading="lazy">
-            <img src="img/mynotes-4.jpg" alt="MyNotes screenshot 4" width="540" height="960" loading="lazy">
-            <img src="img/mynotes-5.jpg" alt="MyNotes screenshot 5" width="540" height="960" loading="lazy">
-            <img src="img/mynotes-6.jpg" alt="MyNotes screenshot 6" width="540" height="960" loading="lazy">
+            <button type="button" class="shot"><img src="img/mynotes-1.jpg" alt="MyNotes: all notes in one place" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/mynotes-2.jpg" alt="MyNotes: rich text note" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/mynotes-3.jpg" alt="MyNotes: checklists" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/mynotes-4.jpg" alt="MyNotes: drawing" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/mynotes-5.jpg" alt="MyNotes: calendar" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/mynotes-6.jpg" alt="MyNotes: reminders" width="720" height="1280" loading="lazy"></button>
+            <button type="button" class="shot"><img src="img/mynotes-7.jpg" alt="MyNotes: dark theme" width="720" height="1280" loading="lazy"></button>
+          </div>
+          <div class="news">
+            <div class="news-head">
+              <h3><span lang="en">What's new in 1.5.4</span><span lang="tr">1.5.4 sürümündeki yenilikler</span></h3>
+              <time datetime="2026-11-30"><span lang="en">November 30, 2026</span><span lang="tr">30 Kasım 2026</span></time>
+            </div>
+            <ul lang="en">
+              <li>Smooth, springy dragging in checklists</li>
+              <li>Find in list and voice typing for checklists</li>
+              <li>Drawing: stroke eraser, white and custom colors</li>
+            </ul>
+            <ul lang="tr">
+              <li>Listelerde yaylı, akıcı sürükleme</li>
+              <li>Listede arama ve sesle yazma</li>
+              <li>Çizim: çizgi silgisi, beyaz ve özel renkler</li>
+            </ul>
           </div>
           <div class="app-actions">
             <a class="btn" href="https://play.google.com/store/apps/details?id=com.aetstudio.mynotes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3.2v17.6a1 1 0 0 0 1.5.86L21 12 6.5 2.34A1 1 0 0 0 5 3.2z"/></svg><span lang="en">Get it on Google Play</span><span lang="tr">Google Play'den indir</span></a>
@@ -816,6 +1029,59 @@
     window.addEventListener('resize', upd);
     strips.push(upd);
   });
+
+  /* ---------- TAM EKRAN GÖRÜNTÜLEYİCİ: ekran görüntüsüne dokununca açılır; kaydırma, ok tuşları, Esc ---------- */
+  if (window.HTMLDialogElement) (function () {
+    var dlg = document.createElement('dialog'); dlg.className = 'viewer'; dlg.setAttribute('data-html2canvas-ignore', '');
+    dlg.innerHTML = '<div class="viewer-track"></div><span class="viewer-count" aria-live="polite"></span>' +
+      '<button type="button" class="viewer-prev">' + chev('M15 5l-7 7 7 7') + '</button>' +
+      '<button type="button" class="viewer-next">' + chev('M9 5l7 7-7 7') + '</button>' +
+      '<button type="button" class="viewer-close">' + chev('M6 6l12 12M18 6L6 18') + '</button>';
+    document.body.appendChild(dlg);
+    var track = dlg.firstChild, count = dlg.querySelector('.viewer-count');
+    var prev = dlg.querySelector('.viewer-prev'), next = dlg.querySelector('.viewer-next'), close = dlg.querySelector('.viewer-close');
+    var shots = [], at = 0;
+    function show() {
+      count.textContent = (at + 1) + ' / ' + shots.length;
+      prev.hidden = at === 0; next.hidden = at === shots.length - 1;
+    }
+    function go(i, instant) {
+      at = Math.max(0, Math.min(shots.length - 1, i)); show();
+      track.scrollTo({ left: at * track.clientWidth, behavior: instant || reduce ? 'instant' : 'smooth' });
+    }
+    function open(btn) {
+      var tr = root.getAttribute('data-lang') === 'tr';
+      shots = Array.prototype.slice.call(btn.parentNode.querySelectorAll('.shot'));
+      dlg.setAttribute('aria-label', tr ? 'Ekran görüntüleri' : 'Screenshots');
+      prev.setAttribute('aria-label', tr ? 'Önceki' : 'Previous'); next.setAttribute('aria-label', tr ? 'Sonraki' : 'Next');
+      close.setAttribute('aria-label', tr ? 'Kapat' : 'Close');
+      track.textContent = '';
+      shots.forEach(function (b) {
+        var s = document.createElement('div'), im = b.querySelector('img').cloneNode(); s.className = 'viewer-slide';
+        im.loading = 'eager'; s.appendChild(im); track.appendChild(s);
+      });
+      dlg.showModal(); close.focus({ preventScroll: true }); go(shots.indexOf(btn), true);
+    }
+    var settle = 0;
+    track.addEventListener('scroll', function () {
+      clearTimeout(settle);
+      settle = setTimeout(function () { if (dlg.open) { at = Math.round(track.scrollLeft / track.clientWidth); show(); } }, 90);
+    }, { passive: true });
+    window.addEventListener('resize', function () { if (dlg.open) go(at, true); });
+    prev.addEventListener('click', function () { go(at - 1); });
+    next.addEventListener('click', function () { go(at + 1); });
+    close.addEventListener('click', function () { dlg.close(); });
+    track.addEventListener('click', function (e) { if (e.target.tagName !== 'IMG') dlg.close(); });
+    /* arkadaki sayfa kaymasın */
+    dlg.addEventListener('wheel', function (e) { if (!e.ctrlKey && Math.abs(e.deltaY) > Math.abs(e.deltaX)) e.preventDefault(); }, { passive: false });
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') go(at + 1); else if (e.key === 'ArrowLeft') go(at - 1);
+      else if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].indexOf(e.key) < 0) return;
+      e.preventDefault();
+    });
+    dlg.addEventListener('close', function () { track.textContent = ''; if (shots[at]) shots[at].focus(); });
+    document.addEventListener('click', function (e) { var b = e.target.closest('.shot'); if (b) open(b); });
+  })();
 
   /* ================================================================
      ARKA PLAN SAHNELERİ — her uygulamanın kendi etkileşimli dünyası
@@ -1289,7 +1555,7 @@
   /* boş bir yere tıklayınca sahnedeki öğeler tıklanan noktadan dağılır (bağlantı/düğme tıklamaları hariç) */
   window.addEventListener('click', function (e) {
     if (reduce || !cur || !cur.scatter) return;
-    if (e.target.closest && e.target.closest('a, button, input, textarea, select, label, .shots, [role="tab"]')) return;
+    if (e.target.closest && e.target.closest('a, button, input, textarea, select, label, .shots, dialog, [role="tab"]')) return;
     cur.scatter(e.clientX, e.clientY);
   });
   var MAKERS = { mix: function () { return GlyphScene('mix'); }, gs: function () { return GlyphScene('gs'); }, am: AlchemyScene, cw: PuzzleScene, mn: NotesScene };
