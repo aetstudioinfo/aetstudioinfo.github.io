@@ -223,7 +223,7 @@
     .app-cols { grid-template-columns: 1fr; gap: 18px; }
     .news { grid-template-columns: 1fr; gap: 12px; }
     .about { grid-template-columns: 1fr; }
-    .app-body { padding: 0 18px 22px; }
+    .app-body { padding: 0 18px 22px; margin-top: -8px; }
     .shots { padding: 4px 18px 8px; margin: 20px -18px 0; scroll-padding-inline: 18px; }
     .shots img { height: 280px; }
     .wrap { padding: 0 16px; }
